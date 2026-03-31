@@ -1,0 +1,137 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background-color: #f4f4f4;
+padding: 20px;
+}
+
+header {
+background-color: #3da9fc;
+color: rgb(13, 12, 12);
+text-align: center;
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;
+}
+
+h1, h2 {
+margin-bottom: 10px;
+}
+
+.contenedor {
+max-width: 1000px;
+margin: auto;
+}
+
+.formulario, .filtros, .lista-libros {
+background: rgb(119, 188, 235);
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+}
+
+form div {
+display: flex;
+flex-direction: column;
+}
+
+label {
+margin-bottom: 5px;
+font-weight: bold;
+}
+
+input, select, button {
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 16px;
+}
+
+button {
+background-color: #0c020b;
+color: rgb(241, 232, 232);
+border: none;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #110111;
+}
+
+.boton-guardar {
+grid-column: span 2;
+}
+
+.filtros-contenido {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+}
+
+.tarjetas {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 15px;
+}
+
+.tarjeta {
+background-color: #fafafa;
+border: 1px solid #ddd;
+padding: 15px;
+border-radius: 10px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.tarjeta h3 {
+color: #130912;
+margin-bottom: 10px;
+}
+
+.tarjeta p {
+margin: 5px 0;
+}
+
+.acciones {
+margin-top: 10px;
+display: flex;
+gap: 10px;
+}
+
+.btn-eliminar {
+background-color: #e74c3c;
+}
+
+.btn-eliminar:hover {
+background-color: #c0392b;
+}
+
+.btn-estado {
+background-color: #27ae60;
+}
+
+.btn-estado:hover {
+background-color: #1e8449;
+}
+
+@media (max-width: 768px) {
+form, .filtros-contenido {
+grid-template-columns: 1fr;
+}
+
+.boton-guardar {
+grid-column: span 1;
+}
+}
